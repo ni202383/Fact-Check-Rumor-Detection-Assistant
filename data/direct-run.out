@@ -1,0 +1,9 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://10.0.47.171:8501
+  External URL: http://96.47.161.78:8501
+
+Starting Streamlit app:
+D:\anaconda3\python.exe -m streamlit run F:\Programming\python\NLP_VeriLens\app.py --server.port 8501 --server.headless true --browser.gatherUsageStats false
